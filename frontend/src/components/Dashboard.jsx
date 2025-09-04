@@ -10,6 +10,7 @@ import {
 } from '@heroicons/react/24/outline';
 import axios from 'axios';
 
+
 const Dashboard = ({ user }) => {
   const [stats, setStats] = useState({
     totalMoods: 0,
