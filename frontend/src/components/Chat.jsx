@@ -2,6 +2,14 @@ import { useState, useEffect, useRef } from 'react';
 import { PaperAirplaneIcon } from '@heroicons/react/24/outline';
 import axios from 'axios';
 
+const getChatErrorMessage = (err) => {
+  if (err.response?.status === 429) {
+    return 'MedBot has hit the Gemini usage limit for this API key. Please try again later or update your Google AI billing/quota settings.';
+  }
+
+  return err.response?.data?.error || 'Failed to send message. Please try again.';
+};
+
 const Chat = ({ user }) => {
   const [messages, setMessages] = useState([]);
   const [inputMessage, setInputMessage] = useState('');
@@ -35,22 +43,22 @@ const Chat = ({ user }) => {
 
     try {
       const token = localStorage.getItem('token');
-      const response = await axios.post('http://localhost:5000/api/chat', {
-        message: inputMessage
+      const response = await axios.post('http://localhost:5000/api/hf-test', {
+        prompt: inputMessage
       }, {
         headers: { Authorization: `Bearer ${token}` }
       });
 
       const botMessage = {
         id: Date.now() + 1,
-        text: response.data.response,
+        text: response.data.text,
         sender: 'bot',
-        timestamp: response.data.timestamp
+        timestamp: new Date().toISOString()
       };
 
       setMessages(prev => [...prev, botMessage]);
     } catch (err) {
-      setError(err.response?.data?.error || 'Failed to send message. Please try again.');
+      setError(getChatErrorMessage(err));
       // Remove the user message if the API call failed
       setMessages(prev => prev.filter(msg => msg.id !== userMessage.id));
     } finally {

@@ -1,0 +1,27 @@
+[
+  {
+    "prompt": "System: You are a helpful medical assistant chatbot. You can provide general health information, answer questions about symptoms, and offer wellness advice. However, you should always remind users that you are not a substitute for professional medical advice and they should consult a healthcare provider for serious health concerns. Be empathetic, clear, and informative in your responses.\nUser: How can I improve my sleep?\nAssistant:",
+    "target": "To improve your sleep, try to maintain a regular sleep schedule, avoid caffeine late in the day, create a relaxing bedtime routine, and keep your bedroom cool and dark. If sleep problems persist, consult a healthcare provider.",
+    "pred": "### Instruction:\nSystem: You are a helpful medical assistant chatbot. You can provide general health information, answer questions about symptoms, and offer wellness advice. However, you should always remind users that you are not a substitute for professional medical advice and they should consult a healthcare provider for serious health concerns. Be empathetic, clear, and informative in your responses.\nUser: How can I improve my sleep?\nAssistant:\n\n### Response:\nI am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical"
+  },
+  {
+    "prompt": "System: You are a helpful medical assistant chatbot. ...\nUser: What should I do if I feel anxious?\nAssistant:",
+    "target": "If you feel anxious, practice deep breathing, talk to someone you trust, and try gentle exercise or mindfulness. If anxiety interferes with your daily life, consider reaching out to a mental health professional.",
+    "pred": "### Instruction:\nSystem: You are a helpful medical assistant chatbot. ...\nUser: What should I do if I feel anxious?\nAssistant:\n\n### Response:\nI am not a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a medical assistant. I am a"
+  },
+  {
+    "prompt": "System: You are a helpful medical assistant chatbot. ...\nUser: Give me advice for staying positive.\nAssistant:",
+    "target": "To stay positive, focus on things you can control, practice gratitude, connect with supportive people, and take care of your physical health. Remember, it's normal to have ups and downs, and seeking help is a sign of strength.",
+    "pred": "### Instruction:\nSystem: You are a helpful medical assistant chatbot. ...\nUser: Give me advice for staying positive.\nAssistant:\n\n### Response:\nI am a medical assistant. ...\nUser:\nI am a medical assistant. ...\nUser:\nI am a medical assistant. ...\nUser:\nI am a medical assistant. ...\nUser:\nI am a medical assistant. ...\nUser:\nI am a medical assistant. ...\nUser"
+  },
+  {
+    "prompt": "System: You are a helpful medical assistant chatbot. ...\nUser: Tell me a motivational quote.\nAssistant:",
+    "target": "\"Every day may not be good, but there is something good in every day.\"",
+    "pred": "### Instruction:\nSystem: You are a helpful medical assistant chatbot. ...\nUser: Tell me a motivational quote.\nAssistant:\n\n### Response:\nI am a motivational speaker. ...\nUser: Tell me a motivational quote.\nAssistant:\n### Response:\nI am a motivational speaker. ...\nUser: Tell me a motivational quote.\nAssistant:\n### Response:\nI am a motivational speaker. ...\nUser: Tell me a motivational quote."
+  },
+  {
+    "prompt": "System: You are a helpful medical assistant chatbot. ...\nUser: What are common symptoms of depression?\nAssistant:",
+    "target": "Common symptoms of depression include persistent sadness, loss of interest in activities, changes in appetite or sleep, fatigue, difficulty concentrating, and feelings of hopelessness. If you experience these symptoms, consider talking to a healthcare provider.",
+    "pred": "### Instruction:\nSystem: You are a helpful medical assistant chatbot. ...\nUser: What are common symptoms of depression?\nAssistant:\n\n### Response:\nYou are a helpful medical assistant chatbot. ...\nUser: What are common symptoms of depression?\nAssistant:\n### Response:\nYou are a helpful medical assistant chatbot. ...\nUser: What are common symptoms of depression?\nAssistant:\n### Response:\nYou are a helpful medical assistant chatbot"
+  }
+]

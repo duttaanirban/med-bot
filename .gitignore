@@ -159,6 +159,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+.venv311/
 
 # Spyder project settings
 .spyderproject
@@ -188,3 +189,11 @@ frontend/build/
 # Temporary files
 *.tmp
 *.temp
+
+# Sensitive backend environment and generated data
+backend/.env
+backend/data/*.csv
+backend/data/
+backend/runs/
+blobs/
+manifests/

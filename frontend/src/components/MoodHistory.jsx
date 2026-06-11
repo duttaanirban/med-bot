@@ -16,7 +16,9 @@ import {
 import { 
   ChartBarIcon, 
   CalendarIcon,
-  MinusIcon
+  MinusIcon,
+  ArrowTrendingUpIcon,
+  ArrowTrendingDownIcon
 } from '@heroicons/react/24/outline';
 import axios from 'axios';
 
@@ -80,8 +82,8 @@ const MoodHistory = ({ user }) => {
 
   const getTrendIcon = (trend) => {
     switch (trend) {
-      case 'improving': return <TrendingUpIcon className="h-5 w-5 text-green-600" />;
-      case 'declining': return <TrendingDownIcon className="h-5 w-5 text-red-600" />;
+      case 'improving': return <ArrowTrendingUpIcon className="h-5 w-5 text-green-600" />;
+      case 'declining': return <ArrowTrendingDownIcon className="h-5 w-5 text-red-600" />;
       default: return <MinusIcon className="h-5 w-5 text-gray-600" />;
     }
   };

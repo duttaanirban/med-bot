@@ -18,8 +18,8 @@ const Footer = () => {
         <div>
           <h4 className="text-sm font-semibold text-gray-900">Contact</h4>
           <ul className="mt-3 space-y-2 text-sm text-gray-600">
-            <li className="flex items-center"><EnvelopeIcon className="h-4 w-4 mr-2" /> support@medbot.app</li>
-            <li className="flex items-center"><PhoneIcon className="h-4 w-4 mr-2" /> +1 (555) 012-3456</li>
+            <li className="flex items-center"><EnvelopeIcon className="h-4 w-4 mr-2" /> medbot@gmail.com</li>
+            <li className="flex items-center"><PhoneIcon className="h-4 w-4 mr-2" /> xyz</li>
             <li className="flex items-center"><MapPinIcon className="h-4 w-4 mr-2" /> Remote • Worldwide</li>
           </ul>
         </div>

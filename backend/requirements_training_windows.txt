@@ -1,0 +1,11 @@
+# Windows-friendly training dependencies (avoid bitsandbytes by default)
+# Install these in a separate virtual environment on Windows. Prefer WSL for advanced setups.
+transformers>=4.35.0
+datasets>=2.13.0
+accelerate>=0.22.0
+peft>=0.4.0
+safetensors>=0.3.0
+sentencepiece
+torch>=2.0.0
+huggingface_hub
+# Note: bitsandbytes is omitted because Windows wheels can be problematic; use WSL or cloud for 4-bit training.

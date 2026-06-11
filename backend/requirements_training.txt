@@ -1,0 +1,13 @@
+# Optional training dependencies for LoRA/PEFT-based fine-tuning
+# Install these in a separate environment on a Linux machine or WSL for best GPU support.
+transformers>=4.35.0
+datasets>=2.13.0
+accelerate>=0.22.0
+peft>=0.4.0
+bitsandbytes>=0.41.0
+safetensors>=0.3.0
+sentencepiece
+torch>=2.0.0
+huggingface_hub
+``` 
+Note: bitsandbytes installation on Windows may fail; prefer Linux/WSL or cloud GPU for training.
