@@ -195,5 +195,12 @@ backend/.env
 backend/data/*.csv
 backend/data/
 backend/runs/
+
+# Generated model/cache artifacts
 blobs/
 manifests/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.npy
